@@ -1,0 +1,6 @@
+{
+  "name": "Task Management App",
+  "description": "A full-stack task manager featuring client-derived user authentication, category filters, responsive metrics, and dynamic dashboard charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
